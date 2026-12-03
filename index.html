@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brain Health Cheat Sheet</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1a1240; --bg-deep:#0f0928; --card:#e8e6ef; --card-2:#f5f4fa;
+  --ink:#1f1240; --ink-muted:#4a3d6e; --magenta:#d6205f; --magenta-bright:#ff3b7a;
+  --text:#f5f4fa; --text-muted:rgba(245,244,250,.78);
+  --strong:#0b6b3e; --good:#1f5fa8; --early:#8a5a00; --mixed:#7a2e8a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 18px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--magenta-bright)}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+
+/* hero */
+header{background:radial-gradient(ellipse at 20% 0%,#3a2a80 0%,var(--bg) 60%,var(--bg-deep) 100%);padding:56px 0 48px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--magenta-bright)}
+h1{font:400 clamp(44px,8vw,76px)/1.02 'Instrument Serif',Georgia,serif;margin:14px 0 18px;letter-spacing:-.01em}
+.lede{font-size:21px;max-width:640px;color:var(--text-muted);margin:0}
+.lede b{color:var(--text)}
+.meta{margin-top:22px;font-size:14px;color:var(--text-muted)}
+.how{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{font:600 15px Inter,sans-serif;border-radius:999px;padding:12px 24px;cursor:pointer;border:1.5px solid var(--magenta-bright);background:transparent;color:var(--magenta-bright);min-height:44px}
+.btn.fill{background:var(--magenta-bright);color:#fff;box-shadow:0 4px 14px rgba(255,59,122,.35)}
+.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
+
+section{margin-top:64px}
+h2{font:700 28px/1.2 Inter;letter-spacing:-.01em;margin:0 0 8px}
+.sub{color:var(--text-muted);margin:0 0 22px;max-width:640px}
+
+/* legend */
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px;color:var(--text-muted);margin-bottom:26px}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend .ease{color:var(--text-muted)}
+.legend .dots i{background:rgba(245,244,250,.28)}
+.legend .dots i.on{background:var(--text)}
+
+/* badges */
+.badge{display:inline-block;font:700 12px Inter;letter-spacing:.06em;text-transform:uppercase;padding:5px 11px;border-radius:999px;color:#fff;white-space:nowrap}
+.b-strong{background:var(--strong)} .b-good{background:var(--good)} .b-early{background:var(--early)} .b-mixed{background:var(--mixed)}
+.ease{display:inline-flex;align-items:center;gap:8px;font:600 13px Inter;color:var(--ink-muted)}
+.dots{display:inline-flex;gap:4px}
+.dots i{width:11px;height:11px;border-radius:50%;background:#c9c4dc;display:block}
+.dots i.on{background:var(--ink)}
+
+/* top 5 cards */
+.top{display:grid;gap:20px}
+.card{background:var(--card);color:var(--ink);border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.25);overflow:hidden}
+.t5{display:grid;grid-template-columns:76px 1fr}
+.num{font:400 64px/1 'Instrument Serif',serif;color:var(--magenta);padding:26px 0 0 24px}
+.t5 .body{padding:26px 28px 6px 6px}
+.t5 h3{font:700 26px/1.2 Inter;margin:0 0 10px;letter-spacing:-.01em}
+.care{font-size:19px;margin:0 0 14px;color:var(--ink)}
+.care b{color:var(--magenta)}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-bottom:16px}
+.do{background:var(--card-2);border-left:4px solid var(--magenta);border-radius:8px;padding:12px 16px;margin:0 0 14px;font-weight:600}
+.do small{display:block;font:700 11px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--magenta);margin-bottom:2px}
+
+/* disclosure */
+details{border-top:1px solid rgba(31,18,64,.14)}
+summary{list-style:none;cursor:pointer;font-weight:600;font-size:16px;padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;color:var(--ink-muted)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 26px/1 Inter;color:var(--magenta);flex:none}
+details[open]>summary::after{content:"–"}
+.more{padding:0 0 18px;font-size:16.5px}
+.more p{margin:0 0 10px}
+.more h4{font:700 12px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-muted);margin:14px 0 4px}
+.src{font-size:14px;color:var(--ink-muted)}
+.src a{color:#a3154a;font-weight:600}
+.caution{background:#fff3d6;border-left:4px solid #d98a00;padding:10px 14px;border-radius:8px;margin:10px 0}
+.caution b{color:#7a4a00}
+
+/* pillars */
+.pillar{margin-bottom:16px}
+.pillar>details{border:0}
+.pillar>details>summary{padding:22px 28px;font:700 21px/1.25 Inter;color:var(--ink)}
+.pillar>details>summary small{display:block;font:400 15px/1.4 Inter;color:var(--ink-muted);margin-top:4px}
+.pillar>details>summary .pn{font:400 15px Inter;color:var(--magenta);font-weight:700;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:2px}
+.items{padding:0 28px 12px}
+.item{border-top:1px solid rgba(31,18,64,.14)}
+.item>summary{padding:16px 0;font-size:18px;color:var(--ink)}
+.item>summary .l{display:flex;flex-direction:column;gap:6px}
+.item .name{font-weight:700}
+.item .why{font-weight:400;font-size:16px;color:var(--ink-muted)}
+.item .chips{margin:6px 0 10px}
+
+/* safety + sources */
+.safety{background:#fff3d6;color:#3a2600;border-radius:20px;padding:28px}
+.safety h2{color:#3a2600}
+.safety ul{margin:12px 0 0;padding-left:22px}
+.safety li{margin-bottom:8px}
+.sources{background:rgba(255,255,255,.06);border-radius:20px;padding:28px}
+.sources ol{padding-left:22px;margin:12px 0 0;font-size:15.5px}
+.sources li{margin-bottom:10px}
+footer{padding:48px 0 64px;font-size:13px;color:rgba(245,244,250,.6)}
+.note{font-size:15px;color:var(--text-muted);border-left:3px solid var(--magenta-bright);padding-left:14px;margin:0 0 22px;max-width:640px}
+
+/* appointment, lists */
+.why-card{background:rgba(255,255,255,.08);border:0;border-radius:14px;padding:0 20px;margin:0 0 22px;max-width:640px}
+.why-card summary{color:var(--text);font-size:17px}
+.why-card summary::after{color:var(--magenta-bright)}
+.why-card ul{margin:0;padding:0 0 14px 20px;color:var(--text-muted)}
+.why-card li{margin-bottom:6px}
+.skiplist{margin:0;padding:0 0 12px 20px}
+.skiplist li{margin-bottom:10px}
+.safety details,.sources details{border:0}
+.safety summary,.sources summary{padding:0;min-height:0}
+.safety summary{color:#3a2600}
+.sources summary{color:var(--text)}
+.safety summary h2,.sources summary h2{margin:0}
+.safety summary small,.sources summary small{display:block;font:400 16px/1.4 Inter;margin-top:4px;opacity:.8}
+.safety summary::after{color:#a3154a}
+.sources summary::after{color:var(--magenta-bright)}
+.safety details[open]>summary,.sources details[open]>summary{margin-bottom:14px}
+.visit{padding:32px}
+.visit h2{font-size:30px;margin:0}
+.visit>details{border:0}
+.visit>details>summary{padding:0;color:var(--ink)}
+.visit>details>summary small{display:block;font:400 17px/1.4 Inter;color:var(--ink-muted);margin-top:6px}
+.visit>details[open]>summary{margin-bottom:18px}
+.imp{display:inline-flex;align-items:center;gap:9px;font:700 14px Inter;color:var(--ink)}
+.bar{display:inline-flex;gap:2px}
+.bar i{width:8px;height:14px;border-radius:2px;background:#c9c4dc;display:block}
+.bar i.on{background:var(--magenta)}
+.imp.unsure{color:var(--ink-muted);border:1.5px dashed #8f86ad;border-radius:999px;padding:3px 11px;font-size:13px}
+.whybox{font-size:16px;margin:0 0 12px}
+.whybox b{color:var(--ink)}
+.item>summary .chips{margin:4px 0 0}
+.visit .care{margin-bottom:18px}
+.ask{list-style:none;margin:0 0 20px;padding:0}
+.ask li{border-top:1px solid rgba(31,18,64,.14)}
+.ask label{display:flex;gap:14px;padding:13px 0;cursor:pointer;min-height:48px}
+.ask input{width:24px;height:24px;flex:none;margin:2px 0 0;accent-color:var(--magenta)}
+.ask b{display:block}
+.ask small{font-size:16px;color:var(--ink-muted)}
+.visit .btn{color:#a3154a;border-color:#a3154a}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.plain{padding:28px}
+.plain h3{font:700 22px/1.25 Inter;margin:0 0 10px}
+.plain ul{margin:0;padding-left:20px}
+.plain li{margin-bottom:10px}
+.read{font-size:13px;font-weight:700}
+
+@media(max-width:600px){
+  .two{grid-template-columns:1fr}
+  .visit,.plain,.safety,.sources{padding:22px}
+  body{font-size:17px}
+  .t5{grid-template-columns:1fr}
+  .num{padding:20px 0 0 22px;font-size:52px}
+  .t5 .body{padding:4px 22px 6px}
+  .pillar>details>summary,.items{padding-left:20px;padding-right:20px}
+}
+@media print{
+  body{background:#fff;color:#000;font-size:12pt}
+  header{background:#fff;color:#000;padding:0}
+  .lede,.sub,.legend,.meta,.note{color:#333}
+  .how,.btn{display:none}
+  .card,.safety,.sources{box-shadow:none;border:1px solid #999;background:#fff;color:#000;break-inside:avoid}
+  .lede b,.note b{color:#000}
+  @page{margin:.5in}
+  .visit{padding:18px}
+  .visit h2{font-size:22pt}
+  .visit p,.visit .care{font-size:11pt;margin:0 0 8px}
+  .visit h3{margin:10px 0 6px}
+  .ask label{padding:7px 0;min-height:0;font-size:11pt}
+  .ask li{break-inside:avoid}
+  .ask small{font-size:10pt}
+  header h1{font-size:26pt;margin:6px 0}
+  .lede{font-size:12pt}
+  .meta{margin-top:8px;font-size:9pt}
+  .visit .src{margin:0}
+  .ask{margin-bottom:8px}
+  .ask label{padding:4px 0}
+  .top,.two{display:block}
+  .card{margin-bottom:12px}
+  .t5 .body{padding-top:16px}
+  .num{padding-top:14px;font-size:44px}
+  .t5 h3{font-size:16pt;margin-bottom:6px}
+  .care{font-size:12pt;margin-bottom:8px}
+  .chips{margin-bottom:8px}
+  .do{padding:8px 12px;margin-bottom:8px}
+  .more{font-size:10.5pt;padding-bottom:8px}
+  summary{padding:6px 0;min-height:0;break-after:avoid}
+  summary::after{display:none}
+  .pillar{break-inside:auto}
+  .item{break-inside:avoid}
+  .sources{break-inside:auto}
+  .bar i{border:1px solid #000;background:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .bar i.on{background:#000}
+  .badge{background:#fff!important;color:#000;border:1px solid #000}
+  .dots i{border:1px solid #000;background:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .dots i.on{background:#000}
+  h1{color:#000;font-size:34pt}
+  .caution,.do{border:1px solid #999;background:#fff;color:#000}
+  section{margin-top:24px}
+  footer{color:#333}
+  body.visit-only header,body.visit-only footer,body.visit-only main>section:not(.keep){display:none}
+  a{color:#000}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">Brain health · Cheat sheet for Mom &amp; Dad</div>
+    <h1>Protect your memory.<br>Start with one appointment.</h1>
+    <p class="lede">One doctor visit can get most of this list started. <b>Start there.</b> Everything else is below, with <b>why it matters to you</b> first and the science one tap away.</p>
+    <p class="meta">Updated December 2026 · Not medical advice. Check with your doctor before changing medicines, supplements, or exercise.</p>
+    <div class="how">
+      <button class="btn fill" id="printAll" type="button">Print it all</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="keep" aria-labelledby="visit">
+    <div class="card visit">
+      <details><summary><span><h2 id="visit">Book this one appointment</h2><small>Ask for your yearly "Wellness" visit. Tap for the 9 questions to bring.</small></span></summary>
+      <p class="care"><b>Why you should care:</b> it's one phone call, and it makes everything else on this page easier.</p>
+      <p>If you have Medicare, ask for the <b>yearly "Wellness" visit</b>. It includes a memory check and a review of your prescriptions. It's covered once every 12 months, and you pay nothing if your provider accepts assignment. Extra tests or services may cost money, so ask first.</p>
+      <h3>Bring these questions</h3>
+      <ul class="ask">
+        <li><label><input type="checkbox"><span><b>What should my blood pressure be?</b><small>Ask how to check it at home.</small></span></label></li>
+        <li><label><input type="checkbox"><span><b>Can we check my cholesterol and blood sugar?</b><small>LDL and A1c. Ask if ApoB makes sense for you.</small></span></label></li>
+        <li><label><input type="checkbox"><span><b>Can we do a memory check today?</b><small>It gives us a starting point to compare with later.</small></span></label></li>
+        <li><label><input type="checkbox"><span><b>Can I get a hearing test and an eye exam?</b><small>Ask who to see and what's covered.</small></span></label></li>
+        <li><label><input type="checkbox"><span><b>Could I have sleep apnea?</b><small>Mention snoring, gasping, or being tired all day.</small></span></label></li>
+        <li><label><input type="checkbox"><span><b>Do I still need everything I take?</b><small>Bring every bottle: prescriptions, vitamins, and sleep aids.</small></span></label></li>
+        <li><label><input type="checkbox"><span><b>Am I due for the shingles vaccine?</b><small>Say so if you only had the older one, Zostavax.</small></span></label></li>
+        <li><label><input type="checkbox"><span><b>Is it safe for me to start lifting weights?</b><small>Mention falls, dizziness, or joint pain.</small></span></label></li>
+        <li><label><input type="checkbox"><span><b>I've been feeling down or alone. What can help?</b><small>If it's true, say it. It counts as brain health.</small></span></label></li>
+      </ul>
+      <button class="btn" id="printVisit" type="button">Print the questions</button>
+      <p class="src">Source: <a href="https://medicare.gov/coverage/yearly-wellness-visits">Medicare.gov, yearly wellness visits</a></p>
+      </details>
+    </div>
+  </section>
+
+  <section aria-labelledby="top5">
+    <h2 id="top5">The top 5</h2>
+
+    <div class="top" id="top"></div>
+  </section>
+
+  <section aria-labelledby="pillars">
+    <h2 id="pillars">The full playbook</h2>
+    <p class="sub">Seven areas, tucked away. Open the one you care about, then tap any item inside it. In each area, the best-proven items come first.</p>
+    <div id="pillarList"></div>
+    <div class="card pillar"><details>
+      <summary><span><span class="pn">Skip these</span>Don't bother (for now)<small>A shorter list is a list you'll keep.</small></span></summary>
+      <div class="items"><ul class="skiplist">
+        <li><b>High-dose fish oil for memory.</b> Not proven, and it has risks.</li>
+        <li><b>Magnesium, glycine, or creatine for memory.</b> We haven't verified the claims.</li>
+        <li><b>Special toothpaste.</b> Brushing, flossing, and cleanings come first.</li>
+        <li><b>Doing all of this at once.</b> Pick one thing.</li>
+      </ul></div>
+    </details></div>
+  </section>
+
+  <section aria-labelledby="safety">
+    <div class="safety"><details><summary><span><h2 id="safety">Before you start: check with your doctor if…</h2><small>Medicines and conditions that change the advice</small></span></summary>
+      <ul>
+        <li>You take a <b>blood thinner</b> or have <b>heart rhythm trouble</b>: ask before taking fish oil.</li>
+        <li>You have <b>kidney disease</b>: ask before raising protein or starting creatine.</li>
+        <li>You take <b>insulin or a sulfonylurea</b> for diabetes: never cut carbs sharply without a plan.</li>
+        <li>You have <b>high blood pressure that isn't controlled</b>: get it under control before heavy lifting.</li>
+        <li>You take <b>sleep aids or "PM" pain relievers</b>: ask about safer swaps. Don't stop prescriptions on your own.</li>
+      </ul>
+    </details></div>
+  </section>
+
+  <section aria-labelledby="src">
+    <div class="sources"><details><summary><span><h2 id="src">Where this comes from</h2><small>Sources, and how well we checked them</small></span></summary>
+      <p class="sub" style="margin-bottom:0"><b>How well we checked:</b> "Page read" means an AI assistant read that web page, which is often a summary or abstract, not the full study. "Search summary only" means the page could not be opened or was not opened, so we relied on search results. Anything marked "from the original notes" has not been checked. No doctor has reviewed this page.</p>
+      <ol>
+        <li><a href="https://www.eurekalert.org/news-releases/1052982">2024 Lancet Commission on dementia: press summary</a>. <span class="read">Page read.</span> <a href="https://discovery.ucl.ac.uk/id/eprint/10196488/">Full report, accepted version</a>: <span class="read">only Table 1 (risk numbers) read</span>.</li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4689591">SPRINT, 2015</a> (deaths) and <a href="https://www.cochrane.org/CD012424/">Cochrane review of exercise and falls, 2019</a>. <span class="read">Search summary only.</span></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/30688979/">SPRINT MIND, <i>JAMA</i>, 2019</a>. <span class="read">Search summary only.</span> The <a href="https://www.nhlbi.nih.gov/news/2019/intensive-blood-pressure-control-may-slow-age-related-brain-damage">NIH heart institute summary</a> was read and supports the mild impairment finding, without the numbers.</li>
+        <li><a href="https://experts.umn.edu/en/publications/hearing-intervention-versus-health-education-control-to-reduce-co/">ACHIEVE hearing trial, <i>Lancet</i>, 2023</a>. <span class="read">Abstract read.</span> The 48% figure comes from the <a href="https://www.nih.gov/news-events/nih-research-matters/hearing-aids-slow-cognitive-decline-people-high-risk">NIH summary</a> and related reports. <span class="read">Search summary only.</span></li>
+        <li><a href="https://alz.org/us-pointer/study-results">U.S. POINTER results, Alzheimer's Association</a>. <span class="read">Page read.</span></li>
+        <li><a href="https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html">CDC activity advice for adults 65 and older</a>. <span class="read">Page read.</span></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8436135">Sleep apnea treatment and dementia, <i>Sleep</i>, 2021</a>. <span class="read">Page read.</span></li>
+        <li><a href="https://med.stanford.edu/news/all-news/2025/03/shingles-vaccination-dementia">Shingles vaccine and dementia, Stanford Medicine, 2025</a>, and <a href="https://www.cdc.gov/shingles/vaccines/index.html">CDC shingles vaccine advice</a>. <span class="read">Pages read.</span></li>
+        <li><a href="https://www.cochrane.org/CD005379">Cochrane review of omega-3, 2012</a>. <span class="read">Page read.</span></li>
+        <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12723971/">Omega-3 and atrial fibrillation, 34 trials</a>. <span class="read">Search summary only.</span></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/38244989/">COSMOS multivitamin analysis, 2024</a>. <span class="read">Search summary only.</span></li>
+        <li><a href="https://www.pubmed.gov/23867520/">PROT-AGE protein advice, 2013</a>. <span class="read">Search summary only.</span></li>
+        <li><a href="https://www.health.harvard.edu/blog/common-anticholinergic-drugs-like-benadryl-linked-increased-dementia-risk-20150128812">Harvard Health on Benadryl-type drugs</a>. <span class="read">Page read.</span> The later study that found no link for antihistamines: <span class="read">search summary only.</span></li>
+        <li><a href="https://medicare.gov/coverage/yearly-wellness-visits">Medicare wellness visit</a>. <span class="read">Page read.</span></li>
+      </ol>
+    </details></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">A family cheat sheet. Educational only, not medical advice. Talk to your doctor or pharmacist about your own situation.</div>
+</footer>
+
+<script>
+const L = {strong:"Strong", good:"Good", early:"Early", mixed:"Mixed"};
+const badge = k => `<span class="badge b-${k}">${L[k]} evidence</span>`;
+const ease = n => `<span class="ease"><span class="dots">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>${['Easy','Medium','Hard'][n-1]}</span>`;
+
+// impact: [score or null, 1 = for both / 0 = only if it applies, where the score comes from]
+const LT = `<a href="https://discovery.ucl.ac.uk/id/eprint/10196488/">Lancet report, Table 1</a>`;
+const IMPACT = {
+ "Get blood pressure under control":[5,0,`In the SPRINT trial, tighter control led to 27% fewer deaths in people with high blood pressure and high heart risk. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4689591">SPRINT, 2015</a>`],
+ "Get your hearing checked":[null,0,`Studies disagree. People with hearing loss have 1.4 times the dementia risk (${LT}), but the main trial found no overall benefit for memory. Hearing well is still worth it for conversation.`],
+ "Walk most days and lift twice a week":[5,1,`Exercise programs cut falls by 23% in older adults. The proof is for balance and leg-strength moves, not walking alone. <a href="https://www.cochrane.org/CD012424/">Cochrane, 2019</a>`],
+ "Know your cholesterol and blood sugar":[5,0,`High LDL goes with 1.3 times the dementia risk, so the most you could cut is about 23%. This was measured in middle age. ${LT}`],
+ "Ask about sleep apnea":[4,0,`Treated patients had 22% lower odds of Alzheimer's. This is a link, not proof. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8436135">Sleep, 2021</a>`],
+ "Daily multivitamin":[1,1,`The trials found a real but very small gain on memory tests. It isn't a risk number, so we gave it the lowest score.`],
+ "Omega-3 (fish oil)":[1,1,`Trials in healthy older adults found no benefit for thinking, so it gets the lowest score.`],
+ "Steady cardio (\"Zone 2\")":[4,1,`Inactive people have 1.25 times the dementia risk, so the most you could cut is about 20%. Already active? You have much of this. ${LT}`],
+ "Strength and balance":[5,1,`Exercise programs cut falls by 23%, mostly balance and leg-strength moves. <a href="https://www.cochrane.org/CD012424/">Cochrane, 2019</a>`],
+ "Steady blood sugar":[8,0,`Diabetes goes with 1.73 times the dementia risk, so avoiding it could cut up to about 42%. Food alone won't get all of that. Measured in middle age. ${LT}`],
+ "Drop the \"PM\" sleep aids":[null,0,`Studies disagree on dementia. The confusion they can cause is reason enough to ask about a swap.`],
+ "Hearing check":[null,0,`Studies disagree. See top-5 card #2.`],
+ "Shingles vaccine":[4,1,`About 20% fewer dementia cases over 7 years in the Wales study, which used the older vaccine. It also helps you avoid shingles.`],
+ "Eyesight":[7,0,`Uncorrected poor vision goes with 1.5 times the dementia risk, so the most you could cut is about 33%. Measured later in life, so it fits your age. ${LT}`],
+ "Time with people":[8,1,`Isolated people have 1.6 times the dementia risk, so the most you could cut is about 38%. Measured later in life. Already social? You have much of this, so protect it. ${LT}`],
+ "Depression":[10,0,`Depression goes with 2.25 times the dementia risk, so the most you could cut is about 56%. Be careful with this one: low mood can also be an early sign of dementia, not a cause. ${LT}`],
+ "Smoking and alcohol":[5,0,`Smoking goes with 1.3 times the dementia risk (up to 5 points). Heavy drinking goes with 1.2 times (up to 3 points). ${LT}`],
+ "Head injuries and falls":[8,1,`A serious head injury goes with 1.7 times the dementia risk, so avoiding one could cut up to about 41%. Most people won't have one. ${LT}`],
+ "Dirty air":[2,1,`Higher air pollution goes with 1.1 times the dementia risk, so the most you could cut is about 9%. ${LT}`]
+};
+const imp = n => { const v=(IMPACT[n]||[null])[0];
+  return v===null ? `<span class="imp unsure">Impact: not sure</span>` :
+  `<span class="imp"><span class="bar" aria-hidden="true">${[1,2,3,4,5,6,7,8,9,10].map(i=>`<i class="${i<=v?'on':''}"></i>`).join('')}</span>Impact: ${v===1?'1':'up to '+v}/10</span>`; };
+const why = n => `<p class="whybox"><b>Why this score:</b> ${IMPACT[n]?IMPACT[n][2]:"We haven't found a number we can back up."}</p>`;
+const RANK = {strong:0, good:1, mixed:2, early:3};
+const score = n => (IMPACT[n]||[null])[0] ?? -1;
+
+const TOP = [
+ {n:1, name:"Get blood pressure under control", ev:"strong", e:2,
+  care:"High blood pressure usually <b>feels like nothing</b>, while it can wear on the blood vessels your brain depends on.",
+  do:"Find out your number and your personal target. Check it at home and bring the results to your doctor.",
+  how:`<p>In SPRINT MIND, aiming for a top number under 120 instead of under 140 led to <b>fewer cases of mild cognitive impairment</b>: 14.6 versus 18.3 per 1,000 people per year, or about 19% lower.</p>
+   <p>It did <b>not</b> clearly lower dementia itself. The trial stopped early and had fewer cases than expected. It also left out people with diabetes or a past stroke.</p>
+   <div class="caution"><b>Careful:</b> Lower isn't right for everyone. Tell your doctor if you feel dizzy or have fallen. Never change blood pressure medicine on your own.</div>
+   <p class="src">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/30688979/">SPRINT MIND, JAMA 2019</a></p>`},
+ {n:2, name:"Get your hearing checked", ev:"good", e:2,
+  care:"When hearing is hard work, it's easy to <b>start skipping the conversations you love</b>.",
+  do:"Book a hearing test. If you need hearing aids, give yourself time to get used to them.",
+  how:`<p>The Lancet Commission ties about <b>7% of dementia cases</b> to hearing loss. High LDL cholesterol has the same share.</p>
+   <p><b>What the trial found:</b> ACHIEVE followed 977 adults aged 70 to 84 for 3 years. Overall, hearing treatment <b>did not</b> slow decline. Results differed in a smaller, higher-risk group, where later reports describe about 48% slower decline. That's a hopeful clue, not proof.</p>
+   <p class="src">Sources: <a href="https://experts.umn.edu/en/publications/hearing-intervention-versus-health-education-control-to-reduce-co/">ACHIEVE, Lancet 2023</a> · <a href="https://www.nih.gov/news-events/nih-research-matters/hearing-aids-slow-cognitive-decline-people-high-risk">NIH summary</a> · <a href="https://www.eurekalert.org/news-releases/1052982">Lancet Commission summary</a></p>`},
+ {n:3, name:"Walk most days and lift twice a week", ev:"good", e:2,
+  care:"Strong legs help you <b>get up, carry groceries, and stay in your own home</b>.",
+  do:"Start with a 10-minute walk after dinner and two 15-minute strength and balance sessions a week. Do it together.",
+  how:`<p><b>Build up to:</b> 150 minutes a week of moderate activity, 2 days of strength work, and some balance practice. That's the CDC's advice for adults 65 and older. The starter plan above is just a first step.</p>
+   <p>In the U.S. POINTER trial, a structured program of exercise, healthy food, brain and social activity, and health checks improved thinking more than a self-guided one. Exercise was <b>one part of a package</b>, so it can't take all the credit.</p>
+   <div class="caution"><b>Careful:</b> Learn good form first. Get high blood pressure under control before heavy lifting.</div>
+   <p class="src">Sources: <a href="https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html">CDC</a> · <a href="https://alz.org/us-pointer/study-results">U.S. POINTER</a></p>`},
+ {n:4, name:"Know your cholesterol and blood sugar", ev:"good", e:2,
+  care:"You can't feel these numbers, but <b>a simple blood test shows them</b> and there are good ways to treat them.",
+  do:"Ask for LDL and A1c. Ask whether ApoB would help, and what your own targets should be.",
+  how:`<p>The Lancet Commission ties about <b>7% of dementia cases</b> to high LDL cholesterol. Diabetes is also on its list of 14.</p>
+   <p>The original notes gave strict targets (ApoB under 80, A1c under 5.2%, fasting insulin under 5). We have not verified those as brain-health targets, so use your doctor's numbers.</p>
+   <p class="src">Source: <a href="https://www.eurekalert.org/news-releases/1052982">Lancet Commission summary</a></p>`},
+ {n:5, name:"Ask about sleep apnea", ev:"good", e:2,
+  care:"If your breathing keeps stopping at night, you can <b>wake up worn out</b> and not know why.",
+  do:"Ask about a sleep test if you snore loudly, gasp at night, or feel tired all day. Many can be done at home.",
+  how:`<p>In a study of 53,321 Medicare patients with sleep apnea, those treated with a breathing machine (such as CPAP) had about <b>22% lower odds</b> of a new Alzheimer's diagnosis over 3 years.</p>
+   <p>It only shows a link. People who use the machine may be healthier in other ways too.</p>
+   <p><b>Tip:</b> If the mask is uncomfortable, ask for another size or style before giving up.</p>
+   <p class="src">Source: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8436135">Dunietz et al., Sleep, 2021</a></p>`}
+];
+
+const SRC = `<a href="https://www.eurekalert.org/news-releases/1052982">Lancet Commission summary</a> for the risk factor. The tips are general common-sense safety advice.`;
+const PILLARS = [
+ {n:"Pillar 1", t:"Supplements and bloodwork", s:"Food first. Test before you buy.", items:[
+  {name:"Daily multivitamin", why:"The original notes said these do almost nothing. A 2024 analysis found a small benefit for memory and thinking.", ev:"good", e:1,
+   do:"It's optional. Ask your pharmacist whether one fits with your medicines.",
+   watch:"The benefit was small, and no one has shown it prevents dementia. Mars Edge, part of Mars Inc., helped fund the research.", src:`<a href="https://pubmed.ncbi.nlm.nih.gov/38244989/">COSMOS analysis, 2024</a>`},
+  {name:"Omega-3 (fish oil)", why:"It's easy to take, but trials in healthy older adults showed no benefit for thinking. The review is from 2012, and newer studies are mixed.", ev:"mixed", e:1,
+   do:"Fatty fish twice a week first. Capsules only after asking your doctor.",
+   watch:"The 2 to 4 grams in the original notes is a high dose. Above 1.5 grams a day, trials found more atrial fibrillation (an irregular heartbeat) in people at high heart risk. Ask first if you have heart trouble or take a blood thinner.", src:`<a href="https://www.cochrane.org/CD005379">Cochrane review, 2012</a> · <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12723971/">Omega-3 and atrial fibrillation, 34 trials</a>`},
+  {name:"B vitamins (B12, B6, folate)", why:"If homocysteine (a blood marker) runs high, it's linked to brain shrinkage. B vitamins can bring it down.", ev:"early", e:1,
+   do:"Ask your doctor to test homocysteine and B12. Supplement only if low. The original notes suggest aiming under 10 µmol/L.",
+   watch:"Original notes claim methylated forms beat folic acid. That isn't settled, so ask your doctor which form to use.", src:"From the original notes, not independently verified."},
+  {name:"Creatine", why:"Brain cells burn a lot of energy. Creatine may help with mental fatigue.", ev:"early", e:1,
+   do:"3–5 g a day is the common dose.",
+   watch:"It can nudge a kidney blood test (creatinine) upward and look like a problem. Tell your doctor you take it. Avoid with kidney disease unless cleared.", src:"From the original notes, not independently verified."}
+ ]},
+ {n:"Pillar 2", t:"Exercise", s:"Good for your body, your mood, and your independence.", items:[
+  {name:"Steady cardio (\"Zone 2\")", why:"Keeps blood flowing to the brain and the heart strong.", ev:"good", e:2,
+   do:"Work up to 150 minutes a week at a pace where you can still talk but feel a bit stretched. Brisk walking, cycling, swimming all count.",
+   watch:"Start slow if you've been inactive. Check in with your doctor first if you have heart symptoms.", src:`<a href="https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html">CDC</a> · <a href="https://alz.org/us-pointer/study-results">U.S. POINTER</a>`},
+  {name:"Hard intervals (optional, once a week)", why:"Short bursts of hard effort may boost brain-growth signals.", ev:"early", e:3,
+   do:"One session: 4 minutes hard, 3 minutes easy, repeated 4 times. Only once your basic cardio is solid.",
+   watch:"Not for everyone. Get a doctor's okay first.", src:"From the original notes, not independently verified."},
+  {name:"Strength and balance", why:"Strength helps you stay independent. Balance helps you stay on your feet.", ev:"good", e:3,
+   do:"At least 2 days a week. Try standing up from a chair, carrying bags, and rows. Add balance practice near a counter.",
+   watch:"Form and joints first. Get high blood pressure under control before heavy lifting.", src:`<a href="https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html">CDC</a> · <a href="https://alz.org/us-pointer/study-results">U.S. POINTER</a>`}
+ ]},
+ {n:"Pillar 3", t:"Food and blood sugar", s:"The brain runs on steady fuel.", items:[
+  {name:"Enough protein", why:"It helps you keep the muscle you need to stay steady and independent.", ev:"early", e:2,
+   do:"Experts suggest at least 1.0–1.2 g per kg of body weight a day after 65, and 1.2 g or more if you exercise. For a 150-pound person, that's about 70–80 g.",
+   watch:"Severe kidney disease? You may need less, so ask first. This advice is about muscle, not proven memory protection.", src:`<a href="https://www.pubmed.gov/23867520/">PROT-AGE expert group, 2013</a>`},
+  {name:"Steady blood sugar", why:"Diabetes is one of the 14 risk factors, and food is one way to help prevent or manage it.", ev:"good", e:2,
+   do:"Cut sugary drinks and refined carbs. Fill up on vegetables, beans, fish, olive oil, and nuts. U.S. POINTER used the similar MIND diet.",
+   watch:"On insulin or a sulfonylurea? A sudden low-carb switch can cause dangerous low blood sugar. Plan it with your doctor.", src:`<a href="https://www.eurekalert.org/news-releases/1052982">Lancet Commission summary</a> · <a href="https://alz.org/us-pointer/study-results">U.S. POINTER</a>`}
+ ]},
+ {n:"Pillar 4", t:"Sleep", s:"Better nights make better days.", items:[
+  {name:"Morning daylight", why:"Sets your body clock, so you fall asleep easier at night.", ev:"early", e:1,
+   do:"10–15 minutes of outdoor light within 30 minutes of waking.", watch:"", src:"From the original notes, not independently verified."},
+  {name:"Cool, fresh bedroom", why:"Cooler air and better airflow mean fewer wake-ups.", ev:"early", e:1,
+   do:"Keep the room about 60–67°F (15–19°C) and crack a window or door if you can.", watch:"", src:"From the original notes, not independently verified."},
+  {name:"Magnesium and glycine before bed", why:"Popular for sleep, but research is thin.", ev:"early", e:1,
+   do:"Ask your pharmacist about dose and interactions before trying.", watch:"Magnesium can affect some heart and kidney medicines.", src:"From the original notes, not independently verified."},
+  {name:"Drop the \"PM\" sleep aids", why:"Benadryl-type ingredients (diphenhydramine) block a brain chemical used for memory and can cause confusion in older adults.", ev:"good", e:1,
+   do:"Check labels: \"PM\", \"Nighttime\", diphenhydramine, doxylamine. Ask your pharmacist for alternatives.",
+   watch:"Three or more years of use of this drug family was linked to 54% higher dementia risk than three months or less. That doesn't prove cause, and a later study found no link for antihistamines. Don't stop prescription medicines without asking.", src:`<a href="https://www.health.harvard.edu/blog/common-anticholinergic-drugs-like-benadryl-linked-increased-dementia-risk-20150128812">Harvard Health</a>`}
+ ]},
+ {n:"Pillar 5", t:"Keep learning", s:"New and hard beats familiar and easy.", items:[
+  {name:"Learn something genuinely new", why:"Repeating Sudoku mostly makes you better at Sudoku. Stretching a new skill is what builds new connections.", ev:"early", e:3,
+   do:"Pick something that combines movement and thinking: an instrument, a language with real conversation, dance such as salsa or tango.",
+   watch:"Feeling frustrated is normal and part of the process. Don't quit when it gets hard.", src:"From the original notes, not independently verified. U.S. POINTER did include brain challenge and social activity in its program."}
+ ]},
+ {n:"Pillar 6", t:"Often overlooked", s:"Small things with real payoffs.", items:[
+  {name:"Hearing check", why:"The Lancet Commission ties about 7% of dementia cases to hearing loss.", ev:"good", e:2,
+   do:"See top-5 card #2.", watch:"", src:`<a href="https://www.eurekalert.org/news-releases/1052982">Lancet Commission summary</a>`},
+  {name:"Gum health", why:"Gum disease means chronic inflammation. Gum bacteria have been found in some brains with Alzheimer's, though that doesn't prove they cause it.", ev:"early", e:1,
+   do:"Brush twice a day, floss daily or use a water flosser, and don't skip dental cleanings.", watch:"", src:"From the original notes, not independently verified."},
+  {name:"Shingles vaccine", why:"A big Wales study found fewer dementia diagnoses in people who got the shingles shot. Shingles is painful on its own, so it's worth getting anyway.", ev:"good", e:1,
+   do:"Ask about Shingrix, two doses 2 to 6 months apart. CDC recommends it at 50 and over, even if you already had Zostavax.",
+   watch:"The study looked at the older live vaccine and showed about a 20% lower dementia risk over 7 years. Whether Shingrix gives the same extra benefit isn't proven yet.", src:`<a href="https://med.stanford.edu/news/all-news/2025/03/shingles-vaccination-dementia">Stanford Medicine summary of the Nature study</a> · <a href="https://www.cdc.gov/shingles/vaccines/index.html">CDC</a>`}
+ ]},
+ {n:"Pillar 7", t:"The big ones we almost missed", s:"All of these are on the Lancet list of 14 risk factors.", items:[
+  {name:"Eyesight", why:"Seeing well keeps you reading, driving, and out with people. Untreated vision loss is tied to about 2% of cases.", ev:"good", e:1,
+   do:"Get an eye exam. Ask about cataracts and whether your glasses are still right.", watch:"", src:SRC},
+  {name:"Time with people", why:"Being cut off from others later in life is tied to about 5% of cases. It also just makes life worse.", ev:"good", e:2,
+   do:"Put one regular thing on the calendar: a class, a weekly lunch, volunteering, or a standing call.", watch:"", src:SRC},
+  {name:"Depression", why:"It can steal your energy, sleep, and focus. It is treatable, and it isn't just part of getting older.", ev:"good", e:2,
+   do:"Tell your doctor if you've felt down or lost interest in things for two weeks or more.",
+   watch:"Thoughts of suicide? Call or text 988 any time.", src:SRC},
+  {name:"Smoking and alcohol", why:"Both are risk factors you can change at any age.", ev:"good", e:3,
+   do:"Ask your doctor for help quitting smoking. If you drink, ask about cutting back.",
+   watch:"If you drink heavily every day, don't stop suddenly. Withdrawal can be dangerous, so get medical help.", src:SRC},
+  {name:"Head injuries and falls", why:"One bad fall can change everything. Head injury is on the list.", ev:"good", e:1,
+   do:"Clear loose rugs, add night lights and grab bars, wear a bike helmet, and always buckle up.",
+   watch:"If you hit your head and take a blood thinner, get emergency care even if you feel fine.", src:SRC},
+  {name:"Dirty air", why:"Air pollution is on the list, and you can cut some of your exposure.", ev:"good", e:1,
+   do:"Check the air quality before outdoor exercise. Stay in on smoky days and run the kitchen fan when you cook.", watch:"", src:SRC}
+ ]}
+];
+
+document.getElementById('top').innerHTML = TOP.map(c => `
+ <article class="card t5">
+  <div class="num" aria-hidden="true">${c.n}</div>
+  <div class="body">
+   <h3>${c.name}</h3>
+   <p class="care">${c.care}</p>
+   <div class="chips">${badge(c.ev)} ${imp(c.name)}</div>
+   <p class="do"><small>What to do</small>${c.do}</p>
+   <details><summary>The evidence and details</summary><div class="more">${why(c.name)}${c.how}</div></details>
+  </div>
+ </article>`).join('');
+
+PILLARS.forEach(p => p.items.sort((a,b) => RANK[a.ev]-RANK[b.ev] || score(b.name)-score(a.name)));
+document.getElementById('pillarList').innerHTML = PILLARS.map(p => `
+ <div class="card pillar"><details>
+  <summary><span><span class="pn">${p.n}</span>${p.t}<small>${p.s}</small></span></summary>
+  <div class="items">${p.items.map(i=>`
+   <details class="item">
+    <summary><span class="l"><span class="name">${i.name}</span><span class="why">${i.why}</span><span class="chips">${badge(i.ev)} ${imp(i.name)}</span></span></summary>
+    <div class="more">
+     ${why(i.name)}
+     <h4>What to do</h4><p>${i.do}</p>
+     ${i.watch?`<div class="caution"><b>Watch out:</b> ${i.watch}</div>`:''}
+     <p class="src">${i.src.startsWith('<a')?'Source: ':''}${i.src}</p>
+    </div>
+   </details>`).join('')}
+  </div>
+ </details></div>`).join('');
+
+const all = () => document.querySelectorAll('main details');
+document.getElementById('printAll').onclick = () => window.print();
+document.getElementById('printVisit').onclick = () => { document.body.classList.add('visit-only'); window.print(); };
+let wasOpen = [];
+window.addEventListener('beforeprint', () => { wasOpen = [...all()].map(d => d.open); all().forEach(d => d.open = true); });
+window.addEventListener('afterprint', () => { all().forEach((d,i) => d.open = wasOpen[i]); document.body.classList.remove('visit-only'); });
+</script>
+</body>
+</html>
